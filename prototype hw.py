@@ -1,9 +1,7 @@
 
-# ==========================================
 # PART 1: STUDENT INFORMATION
-# ==========================================
 
-# Step 1: Create a function called student_greeting()
+# Step 1: Complete student_greeting()
 # It should accept a student's name as a parameter.
 # Print a welcome message using the student's name.
 
@@ -12,7 +10,7 @@ def student_greeting(name):
     pass
 
 
-# Step 2: Create a function called display_student_info()
+# Step 2: Complete display_student_info()
 # It should accept the student's name and student ID.
 # Print both pieces of information.
 
@@ -31,13 +29,11 @@ student_id = 1025
 
 # Your function calls here
 
-# ==========================================
 # PART 2: CALCULATE STUDENT GRADES
-# ==========================================
 
-# Step 1: Create a function called calculate_average().
+# Step 1: Complete calculate_average().
 # Accept three test scores as parameters.
-# Calculate the average and RETURN the result.
+# Calculate the average and return the result.
 
 def calculate_average(score1, score2, score3):
     # Calculate the average here
@@ -46,7 +42,7 @@ def calculate_average(score1, score2, score3):
     pass
 
 
-# Step 2: Create a function called display_grade_info().
+# Step 2: Complete display_grade_info().
 # Accept the average score as a parameter.
 # Print the average score.
 
@@ -62,7 +58,7 @@ test2 = 90
 test3 = 95
 
 
-# Step 4: Call your calculate_average() function.
+# Step 4: Call calculate_average()
 # Store the returned value in a variable called average_score.
 
 average_score =
@@ -71,14 +67,11 @@ average_score =
 # Step 5: Call display_grade_info() and pass in average_score.
 
 
-# Step 6: Reuse your functions from Part 1
-# to display the student's information.
+# Step 6: Reuse your functions from Part 1 to display the student's information.
 
-# ==========================================
 # PART 3: STUDENT PERFORMANCE REPORT
-# ==========================================
 
-# Step 1: Create a function called get_letter_grade().
+# Step 1: Complete called get_letter_grade().
 # Accept the numerical average as a parameter.
 # Use if, elif, and else statements to determine
 # the letter grade.
