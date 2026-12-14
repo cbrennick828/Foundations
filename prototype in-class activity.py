@@ -16,8 +16,8 @@ def get_test_scores():
 def calculate_average(scores):
     total = 0
 
-for score in scores:
-       		 total = score
+    for score in scores:
+        total = score  # BUG: Should use += instead of =
 
     average = total / len(scores)
     return average
@@ -32,6 +32,7 @@ def display_report(name, scores, average):
         print(score)
 
     print("Average:", average)
+
 
 def main():
     student = get_student_name()
